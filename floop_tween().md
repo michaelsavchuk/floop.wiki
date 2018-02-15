@@ -2,18 +2,19 @@
 
 This script simply eases a value over a length of time. It is intended to be used internally, but it can be useful outside of floop for your own thing.
 
-### Arguments:
+### Arguments
 Name|Type|Required|Description
-----|----|--------|-----------
-ease|number|:white_check_mark:|Easing equation to use (Use the eases enum that comes with floop)
-start|number|:white_check_mark:|The value to ease from
-end|number|:white_check_mark:|The value to ease to
-time|number|:white_check_mark:|The current time (in relation to duration)
-duration|number|:white_check_mark:|The total time the ease should take
-opt1?|number|:x:|Extra argument 1 (for back eases, it's the overshoot) (for elastic eases, it's the amplitude)
-opt2?|number|:x:|Extra argument 2 (for elastic eases, it's the period)
-
-### Usage example:
+----|----|:------:|-----------
+ease|real|✔️|Easing equation to use (Use the eases enum that comes with floop)
+start|real|✔️|The value to ease from
+end|real|✔️|The value to ease to
+time|real|✔️|The current time (in relation to duration)
+duration|real|✔️|The total time the ease should take
+opt1?|real|❌|Extra argument 1 (for back eases, it's the overshoot) (for elastic eases, it's the amplitude)
+opt2?|real|❌|Extra argument 2 (for elastic eases, it's the period)
+### Returns
+Real: The tweened value
+### Usage example
 This will ease the x position of an object from 0 to 100 using the quad_in equation over a duration of 3 seconds.
 ```gml
 // CREATE EVENT
