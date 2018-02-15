@@ -5,7 +5,7 @@ This script simply eases a value over a length of time. It is intended to be use
 ### Arguments
 Name|Type|Required|Description
 ----|----|:------:|-----------
-ease|real|✔️|Easing equation to use (Use the eases enum that comes with floop)
+ease|real|✔️|Easing equation to use. Refer to [here](https://github.com/Pixelrobin/floop-gms/wiki/Included-Enums) to view all the avaliable values.
 start|real|✔️|The value to ease from
 end|real|✔️|The value to ease to
 time|real|✔️|The current time (in relation to duration)
