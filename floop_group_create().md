@@ -1,7 +1,7 @@
 ## floop_group_create()
 Create a floop group.
 
-> :information_source: To avoid memory leaks, make sure to destroy the floop group once you're done with it via `floop_group_destroy`.
+> :information_source: To avoid memory leaks, make sure to destroy the floop group once you're done with it via [[floop_group_destroy|floop_group_destroy()]].
 
 ### Arguments
 None
