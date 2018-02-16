@@ -12,12 +12,12 @@ Queue a tween to ease a value under the given key in a floop group. For your con
 |----------|--------|:-------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | id       | real   |  :heavy_check_mark:️ | Floop group id                                                                                                                                         |
 | key      | string |  :heavy_check_mark:️ | Key to use                                                                                                                                             |
-| ease     | real   |  :heavy_check_mark:️ | Easing equation to use. Refer to [[here|Included Enums]] to view all the available values.                 |
+| ease     | real   |  :heavy_check_mark:️ | Easing equation to use. Refer to [here](wiki/Included-Enums) to view all the available values.                 |
 | start    | real   |  :heavy_check_mark:️ | The value to ease from                                                                                                                                 |
 | end      | real   |  :heavy_check_mark:️ | The value to ease to                                                                                                                                   |
 | delay    | real   |  :heavy_check_mark:️ | Steps to delay before starting the tween                                                                                                               |
 | duration | real   |  :heavy_check_mark: | The total time the tween should take                                                                                                                   |
-| loop?    | real   |         :x:         | Looping mode. Defaults to `loops.none`. Refer to [[here|Included Enums]] to view all the available values. |
+| loop?    | real   |         :x:         | Looping mode. Defaults to `loops.none`. Refer to [here](wiki/Included-Enums) to view all the available values. |
 | opt1?    | real   |         :x:         | Extra argument 1 (for back eases, it's the overshoot) (for elastic eases, it's the amplitude)                                                          |
 | opt2?    | real   |         :x:         | Extra argument 2 (for elastic eases, it's the period)                                                                                                  |
 
