@@ -15,5 +15,5 @@ Create a floop group and set the "example" key value to a random number.
 ```gml
 var fg = floop_group_create();
 
-floop_group_set(fg, "example", irandom(100));-
+floop_group_set(fg, "example", irandom(100));
 ```

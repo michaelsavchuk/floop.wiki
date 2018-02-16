@@ -24,4 +24,4 @@ Since floop groups are made from ds_maps you can access them with the standard `
 ```
 some_var = floop_group_id[? "key_name"]
 ```
-If you do that, make sure to never get or set the blank string value (`""`) unless you know what you are doing!
+> :warning: If you do that, make sure to never get or set the blank string value (`""`) unless you know what you are doing!

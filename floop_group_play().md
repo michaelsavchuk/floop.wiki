@@ -1,5 +1,11 @@
 ## floop_group_play(id, key, ease, start, end, delay, duration, loop?, opt1?, opt2?)
-Queue a tween to ease a value under the given key in a floop group. For your convenience, the delay + duration is returned to make it easier to offset multiple tweens correctly. Please note that in order to actually update this tween, you need to use `floop_group_update()`.
+Queue a tween to ease a value under the given key in a floop group. For your convenience, the delay + duration is returned to make it easier to offset multiple tweens correctly. You can play a key as many times as you want, as this will not effect currently queued tweens on that key.
+
+> :information_source: To actually update what you play, use `floop_group_update`.
+
+> :information_source: Currently, the only way to stop this after playing is by using `floop_group_cancel`, **which cancels all tweens on a key**.
+
+> :warning: Playing a value will not cancel any previous plays made that didn't finish yet. Take care to avoid overlap, as they can lead to unexpected behavior.
 
 ### Arguments
 | Name     | Type   |       Required      | Description                                                                                                                                            |
@@ -25,7 +31,7 @@ Create a floop group, and tween the "example" and "example2" key values over tim
 fg = floop_group_create();
 
 // Tween "example" from 0 to 100 in 1000 frames after 300 frames from now
-var next = floop_group_play(fg, "example", eases.expo_in, 0, 100, 300, 1000)
+var next = floop_group_play(fg, "example", eases.expo_in, 0, 100, 300, 1000);
 
 // Tween "example2" from 0 to 100, in 520 frames,
 // looping back and forth via loops.patrol,
