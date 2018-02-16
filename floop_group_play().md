@@ -1,9 +1,9 @@
 ## floop_group_play(id, key, ease, start, end, delay, duration, loop?, opt1?, opt2?)
 Queue a tween to ease a value under the given key in a floop group. For your convenience, the delay + duration is returned to make it easier to offset multiple tweens correctly. You can play a key as many times as you want, as this will not effect currently queued tweens on that key.
 
-> :information_source: To actually update what you play, use `floop_group_update`.
+> :information_source: To actually update what you play, use [[floop_group_update|floop_group_update()]].
 
-> :information_source: Currently, the only way to stop this after playing is by using `floop_group_cancel`, **which cancels all tweens on a key**.
+> :information_source: Currently, the only way to stop this after playing is by using [[floop_group_cancel|floop_group_cancel()]], **which cancels all tweens on a key**.
 
 > :warning: Playing a value will not cancel any previous plays made that didn't finish yet. Take care to avoid overlap, as they can lead to unexpected behavior.
 
@@ -12,12 +12,12 @@ Queue a tween to ease a value under the given key in a floop group. For your con
 |----------|--------|:-------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | id       | real   |  :heavy_check_mark:️ | Floop group id                                                                                                                                         |
 | key      | string |  :heavy_check_mark:️ | Key to use                                                                                                                                             |
-| ease     | real   |  :heavy_check_mark:️ | Easing equation to use. Refer to [here](https://github.com/Pixelrobin/floop-gms/wiki/Included-Enums) to view all the available values.                 |
+| ease     | real   |  :heavy_check_mark:️ | Easing equation to use. Refer to [[here|Included Enums]] to view all the available values.                 |
 | start    | real   |  :heavy_check_mark:️ | The value to ease from                                                                                                                                 |
 | end      | real   |  :heavy_check_mark:️ | The value to ease to                                                                                                                                   |
 | delay    | real   |  :heavy_check_mark:️ | Steps to delay before starting the tween                                                                                                               |
 | duration | real   |  :heavy_check_mark: | The total time the tween should take                                                                                                                   |
-| loop?    | real   |         :x:         | Looping mode. Defaults to `loops.none`. Refer to [here](https://github.com/Pixelrobin/floop-gms/wiki/Included-Enums) to view all the available values. |
+| loop?    | real   |         :x:         | Looping mode. Defaults to `loops.none`. Refer to [[here|Included Enums]] to view all the available values. |
 | opt1?    | real   |         :x:         | Extra argument 1 (for back eases, it's the overshoot) (for elastic eases, it's the amplitude)                                                          |
 | opt2?    | real   |         :x:         | Extra argument 2 (for elastic eases, it's the period)                                                                                                  |
 

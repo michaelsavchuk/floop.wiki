@@ -1,4 +1,4 @@
-These enums are used in `floop_tween` and `floop_group_play` to make specifying what you want easier.
+These enums are used in [[floop_tween|floop_tween()]] and [[floop_group_play|floop_group_play()]] to make specifying what you want easier.
 
 ## `eases`
 Used to specify an easing equation, which is the way that the value will be interpreted. For some nice visuals into what each easing equation does, look at [easings.net](http://easings.net/)
@@ -52,7 +52,7 @@ enum eases {
 ```
 
 ## `loops`
-These are used to specify a looping style for your tweens. Only be used in `floop_group_play`.
+These are used to specify a looping style for your tweens. Only be used in [[floop_group_play|floop_group_play]].
 
 ```
 enum loops {
