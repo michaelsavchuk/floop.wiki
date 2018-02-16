@@ -4,6 +4,8 @@ If you simply want to tween a single value like many other libraries out there, 
 ## Using Floop Groups
 Floop groups are built off of `ds_maps`, once created, you can access them as such but it's best not to unless you know what you are doing. If you do, make sure to never set or get an empty string as the key since it is used internally to make floop groups work.
 
+The basic idea is that you can set and get values by their keys like a normal `ds_map`, with the added bonus of being able to queue tweens on certain key values in a fire-and-forget way.
+
 ### Creating a floop group
 Simple enough, use [[floop_group_create|floop_group_create()]]. Store the returned id so you can refer to it later, just like many other things in gamemaker.
 ```gml
