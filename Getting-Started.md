@@ -1,7 +1,7 @@
 ## Tweening values
 If you simply want to tween a value, use [`floop_tween`](floop_tween()). A good reference for tweening is can be found [here](http://easings.net).
 
-Let's say we want to change the x and y scale of an object from 1 to 2 over 1000 frames...
+Let's say we want to change the x and y scale of an object from 1 to 2 over 50 frames...
 ```gml
 // --- CREATE EVENT ---
 time = 0;
